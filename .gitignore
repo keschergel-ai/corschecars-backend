@@ -1,0 +1,19 @@
+target/
+*.log
+.env
+.env.*
+!.env.example
+
+# IDE metadata and temporary editor files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.metadata/
+.vscode/.history/
+.vscode/*.log
+*.swp
+*.swo
+*~
+*.tmp
